@@ -1,0 +1,16 @@
+{ 
+    "name": "Dhanush Kumar K N",
+    "email": "Dhanushkumark.n1998@gmail.com",
+    "password": "sachin@1998",
+    "interest":[ "Playwright","Cypress","Phython","TestNG"],
+    "gender": "Male",
+    "address": { 
+        "area": "hsr",
+        "city": "Bangalore",
+        "pincode": "564792"
+    }
+    
+   
+
+
+}
